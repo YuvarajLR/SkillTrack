@@ -32,7 +32,7 @@ Open the link shown in the terminal.
 ## Progress
 
 - [x] Setup, navbar, Skills page
-- [ ] Daily Log
+- [x] Daily Log
 - [ ] Practice and Jobs
 - [ ] Backend (Express + database)
 - [ ] Connect frontend to backend
