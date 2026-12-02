@@ -33,7 +33,7 @@ Open the link shown in the terminal.
 
 - [x] Setup, navbar, Skills page
 - [x] Daily Log
-- [ ] Practice and Jobs
+- [x] Practice and Jobs
 - [ ] Backend (Express + database)
 - [ ] Connect frontend to backend
 - [ ] Dashboard
