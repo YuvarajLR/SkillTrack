@@ -2,6 +2,8 @@ import { BrowserRouter, NavLink, Routes, Route } from "react-router-dom";
 import Skills from "./pages/Skills";
 import Placeholder from "./pages/Placeholder";
 import DailyLog from "./pages/DailyLog";
+import Practice from "./pages/Practice";
+import Jobs from "./pages/Jobs";
 
 const links = [
   { to: "/", label: "Dashboard" },
@@ -46,8 +48,8 @@ export default function App() {
           <Route path="/" element={<Placeholder title="Dashboard" day="Day 7" />} />
           <Route path="/skills" element={<Skills />} />
           <Route path="/log" element={<DailyLog />} />
-          <Route path="/practice" element={<Placeholder title="Practice" day="Day 4" />} />
-          <Route path="/jobs" element={<Placeholder title="Jobs" day="Day 4" />} />
+          <Route path="/practice" element={<Practice />} />
+          <Route path="/jobs" element={<Jobs />} />
         </Routes>
       </div>
     </BrowserRouter>
